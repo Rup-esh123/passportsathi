@@ -1,0 +1,24 @@
+{
+  "name": "passport-automation-system",
+  "version": "1.0.0",
+  "description": "Passport Automation System — Fullstack MERN Application",
+  "scripts": {
+    "install:all": "npm install --prefix server && npm install --prefix client",
+    "build": "npm install --prefix client && npm run build --prefix client",
+    "start": "node server/server.js",
+    "server": "npm run dev --prefix server",
+    "client": "npm run dev --prefix client",
+    "dev": "node start-dev.js",
+    "seed": "npm run seed --prefix server"
+  },
+  "keywords": [
+    "passport",
+    "automation",
+    "mern",
+    "express",
+    "react",
+    "vite"
+  ],
+  "author": "",
+  "license": "ISC"
+}
